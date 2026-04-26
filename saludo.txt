@@ -1,1 +1,1 @@
-"Hola desde Feature 1" 
+Hola desde ambas Features
